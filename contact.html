@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Closet - Rent | Wear | Return</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="Icon" href="./Images/closet_logo.ico" type="image/x-icon">
+</head>
+<body>
+    <fieldset>
+        <legend>Contact Us</legend>
+        <p>We're here to assist you. Please fill out the given form, so our Customer Support Team can contact you for selecting a dress according to your preference & making your event memorable.</p>
+        <form action="" method="post">
+            <label>
+                Name:
+                <input type="text" required>
+            </label><br>
+            <label>
+                Contact <abbr title="Number">No.</abbr>
+                <input type="tel" maxlength="13" size="30" placeholder="+923000000000" required>
+            </label>
+            <p>
+                I am interested in dress:<br>
+                <input type="checkbox" name="dress" value="Bridal">Bridal Wear
+                <input type="checkbox" name="dress" value="Formal">Formal Wear
+                <input type="checkbox" name="dress" value="Men's">Men's Wear
+            </p>
+            <p>
+                Your Event Type:
+                <select name="Event" required>
+                    <option value="Mehndi">Mehndi</option>
+                    <option value="Baraat">Baraat</option>
+                    <option value="Valima">Valima</option>
+                </select>
+            </p>
+            <p>
+                Your Event Date:
+                <input type="date">
+            </p>
+             <p>
+                Your Preferred Contact Method:<br> 
+                <input type="radio" name="contact" value="Call">By Call
+                <input type="radio" name="contact" value="WA">By WhatsApp Message
+            </p>
+             <p>
+                Your Preferred Contact Time: 
+                <input type="time">
+            </p>
+        </form>
+    </fieldset>
+</body>
+</html>
